@@ -196,18 +196,15 @@ O componente `GrafoView` desenha o grafo em SVG puro, sem bibliotecas de gráfic
 
 ## Uso de Inteligência Artificial
 
-**Ferramenta utilizada:** Claude (Anthropic).
+Usei o Claude (Anthropic) como apoio para entender a arquitetura do projeto (camadas do backend, contrato da API e organização do frontend) e para ajudar no desenvolvimento do `GrafoView`, componente que desenha o grafo de cidades e estradas.
 
-**Em quais etapas foi utilizada:** a IA foi usada para **compreender a arquitetura** do projeto, tanto do backend (camadas de controller, service e repository, e o contrato da API) quanto do frontend (organização em components, hooks, pages, services e types). Também auxiliou no desenvolvimento do **componente de grafo** (`GrafoView`), que faz a representação visual das cidades e estradas.
+Para validar o resultado, executei os casos da seção [Testes obrigatórios](#testes-obrigatórios) com a API rodando e conferi se o caminho destacado no grafo batia com as distâncias cadastradas.
 
-**O que foi aproveitado e o que foi alterado pelo grupo:** _preencher: por exemplo, quais trechos do `GrafoView` e da estrutura do frontend foram mantidos e quais ajustes o grupo fez (estilos, textos, layout, tratamento de erros etc.)._
-
-**Como o grupo verificou e compreendeu o código:** _preencher: por exemplo, testes manuais dos 10 casos obrigatórios com a API rodando, leitura e explicação do código gerado, comparação do resultado do grafo visual com as distâncias cadastradas._
-
-O algoritmo de Dijkstra e as regras de negócio do backend foram implementados e são explicados pelo grupo na apresentação.
+O algoritmo de Dijkstra e as regras de negócio do backend foram implementados por mim.
 
 ## Autores
 
-- _Nathan Ramos Rezende_
+- Nathan Ramos Rezende
+
 
 Disciplina: INF104 – Estrutura de Dados · Professor: Anderson Resende Lamas · UNIVIÇOSA
